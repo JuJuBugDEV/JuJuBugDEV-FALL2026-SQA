@@ -1,0 +1,40 @@
+Function: checkIfWeirdYAML
+Tests: 100
+Errors: 0
+
+Function: isValidUserName
+Tests: 100
+Errors: 0
+
+Function: isValidPasswordName
+Tests: 100
+Errors: 0
+
+Function: isValidKey
+Tests: 100
+Errors: 0
+
+Function: getKeyRecursively
+Tests: 100
+Errors: 0
+
+Function: getValuesRecursively
+Tests: 100
+Errors: 0
+
+Function: getValsFromKey
+Tests: 100
+Errors: 0
+
+Function: keyMiner
+Tests: 100
+Errors: 0
+
+Function: constructHelmString
+Tests: 100
+Errors: 0
+
+Function: getValidTaints
+Tests: 100
+Errors: 0
+
